@@ -21,6 +21,8 @@
       $('body').addClass('research-page');
     } else if (region === '#contact') {
       $('body').addClass('contact-page');
+    } else if (region === '#contact') {
+      $('body').addClass('contact-page');
     }
     
     // Now show the region specified in the URL hash
